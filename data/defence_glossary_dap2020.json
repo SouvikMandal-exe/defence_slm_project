@@ -1,0 +1,991 @@
+[
+  {
+    "acronym": "QR",
+    "expansion": "Qualitative Requirements",
+    "meaning": "Minimum technical and operational performance parameters that a proposed defence system or equipment must meet.",
+    "ambiguous": true,
+    "civilian_meaning": "Quick Response (QR code)",
+    "context_keywords": [
+      "equipment",
+      "trial",
+      "system",
+      "procurement",
+      "gsqr",
+      "draft",
+      "formulation",
+      "service",
+      "staff"
+    ]
+  },
+  {
+    "acronym": "GSQR",
+    "expansion": "General Staff Qualitative Requirements",
+    "meaning": "Formal operational and technical specifications issued by the Indian Army General Staff for procuring new equipment.",
+    "ambiguous": false,
+    "civilian_meaning": null,
+    "context_keywords": [
+      "army",
+      "staff",
+      "equipment",
+      "trial",
+      "specification"
+    ]
+  },
+  {
+    "acronym": "AoN",
+    "expansion": "Acceptance of Necessity",
+    "meaning": "Formal approval by the Defence Acquisition Council or competent authority validating the requirement and cost ceiling for a capital acquisition.",
+    "ambiguous": true,
+    "civilian_meaning": "All or Nothing",
+    "context_keywords": [
+      "dac",
+      "acquisition",
+      "capital",
+      "proposal",
+      "cost",
+      "validity",
+      "accorded",
+      "procurement"
+    ]
+  },
+  {
+    "acronym": "ToT",
+    "expansion": "Transfer of Technology",
+    "meaning": "Structured transfer of design, manufacturing know-how, and technical documentation from an OEM or DRDO to an Indian production agency.",
+    "ambiguous": true,
+    "civilian_meaning": "Time of Transmission / Terms of Trade",
+    "context_keywords": [
+      "oem",
+      "indigenous",
+      "manufacturing",
+      "production",
+      "licen",
+      "agreement",
+      "drdo",
+      "dpsu"
+    ]
+  },
+  {
+    "acronym": "IDDM",
+    "expansion": "Indigenously Designed, Developed and Manufactured",
+    "meaning": "Highest-priority acquisition category under DAP 2020 for equipment designed, developed, and manufactured in India with prescribed indigenous content.",
+    "ambiguous": false,
+    "civilian_meaning": null,
+    "context_keywords": [
+      "buy",
+      "indian",
+      "category",
+      "dap",
+      "indigenous",
+      "content"
+    ]
+  },
+  {
+    "acronym": "RFI",
+    "expansion": "Request for Information",
+    "meaning": "Initial market-survey document issued to potential vendors to gather technical capabilities, indicative costs, and availability before drafting QRs.",
+    "ambiguous": true,
+    "civilian_meaning": "Radio Frequency Interference",
+    "context_keywords": [
+      "vendor",
+      "market",
+      "response",
+      "procurement",
+      "issued",
+      "industry",
+      "dap"
+    ]
+  },
+  {
+    "acronym": "L1",
+    "expansion": "Lowest Compliant Bidder",
+    "meaning": "The technically compliant vendor quoting the lowest evaluated commercial price in a competitive defence tender.",
+    "ambiguous": true,
+    "civilian_meaning": "Level 1 Support / Layer 1 Blockchain / L1 Cache",
+    "context_keywords": [
+      "bidder",
+      "commercial",
+      "tender",
+      "quote",
+      "contract",
+      "vendor",
+      "cnc",
+      "price"
+    ]
+  },
+  {
+    "acronym": "CNC",
+    "expansion": "Contract Negotiation Committee",
+    "meaning": "Inter-departmental committee that benchmarks prices and negotiates commercial and contractual terms with the L1 vendor.",
+    "ambiguous": true,
+    "civilian_meaning": "Computer Numerical Control",
+    "context_keywords": [
+      "price",
+      "negotiation",
+      "l1",
+      "vendor",
+      "contract",
+      "benchmark",
+      "commercial"
+    ]
+  },
+  {
+    "acronym": "RFP",
+    "expansion": "Request for Proposal",
+    "meaning": "Formal solicitation document inviting technical and commercial bids from shortlisted vendors after Acceptance of Necessity.",
+    "ambiguous": false,
+    "civilian_meaning": null,
+    "context_keywords": [
+      "bid",
+      "vendor",
+      "issued",
+      "commercial",
+      "technical",
+      "aon"
+    ]
+  },
+  {
+    "acronym": "DAC",
+    "expansion": "Defence Acquisition Council",
+    "meaning": "Apex decision-making body chaired by the Raksha Mantri that oversees defence procurement policy and grants AoN for major capital acquisitions.",
+    "ambiguous": true,
+    "civilian_meaning": "Digital-to-Analog Converter",
+    "context_keywords": [
+      "raksha",
+      "aon",
+      "chaired",
+      "capital",
+      "acquisition",
+      "approved",
+      "proposal"
+    ]
+  },
+  {
+    "acronym": "DPB",
+    "expansion": "Defence Procurement Board",
+    "meaning": "Board chaired by the Defence Secretary that monitors capital acquisition progress and recommends major cases to the DAC.",
+    "ambiguous": true,
+    "civilian_meaning": "Distribution Power Board",
+    "context_keywords": [
+      "secretary",
+      "capital",
+      "acquisition",
+      "dac",
+      "board",
+      "recommended"
+    ]
+  },
+  {
+    "acronym": "DAP",
+    "expansion": "Defence Acquisition Procedure",
+    "meaning": "Official Ministry of Defence manual governing capital acquisition of defence equipment and services, replacing DPP in 2020.",
+    "ambiguous": true,
+    "civilian_meaning": "Di-Ammonium Phosphate / Delivered at Place",
+    "context_keywords": [
+      "2020",
+      "capital",
+      "acquisition",
+      "category",
+      "procurement",
+      "mod"
+    ]
+  },
+  {
+    "acronym": "DPP",
+    "expansion": "Defence Procurement Procedure",
+    "meaning": "Predecessor policy framework to DAP 2020 that governed Indian defence capital procurement from 2002 to 2016.",
+    "ambiguous": true,
+    "civilian_meaning": "Director of Public Prosecutions",
+    "context_keywords": [
+      "2016",
+      "procurement",
+      "replaced",
+      "dap",
+      "capital",
+      "mod"
+    ]
+  },
+  {
+    "acronym": "TEC",
+    "expansion": "Technical Evaluation Committee",
+    "meaning": "Committee that examines vendor technical bids against RFP compliance parameters before field evaluation trials.",
+    "ambiguous": true,
+    "civilian_meaning": "Thermoelectric Cooler / Telecommunication Engineering Centre",
+    "context_keywords": [
+      "technical",
+      "bid",
+      "rfp",
+      "compliance",
+      "committee",
+      "shortlist"
+    ]
+  },
+  {
+    "acronym": "FET",
+    "expansion": "Field Evaluation Trials",
+    "meaning": "User-conducted physical and operational trials of shortlisted vendor equipment across specified terrain and climatic conditions.",
+    "ambiguous": true,
+    "civilian_meaning": "Field-Effect Transistor",
+    "context_keywords": [
+      "trial",
+      "user",
+      "equipment",
+      "terrain",
+      "summer",
+      "winter",
+      "evaluation"
+    ]
+  },
+  {
+    "acronym": "NCNC",
+    "expansion": "No Cost No Commitment",
+    "meaning": "Trial basis under which vendors offer equipment for field evaluation at their own expense without any purchase obligation on the buyer.",
+    "ambiguous": false,
+    "civilian_meaning": null,
+    "context_keywords": [
+      "trial",
+      "basis",
+      "vendor",
+      "cost",
+      "commitment",
+      "evaluation"
+    ]
+  },
+  {
+    "acronym": "IC",
+    "expansion": "Indigenous Content",
+    "meaning": "Percentage of total contract value representing domestic design, materials, and manufacturing value-add in India under DAP 2020.",
+    "ambiguous": true,
+    "civilian_meaning": "Integrated Circuit / Internal Combustion",
+    "context_keywords": [
+      "percentage",
+      "dap",
+      "iddm",
+      "buy",
+      "indian",
+      "domestic",
+      "50%",
+      "60%"
+    ]
+  },
+  {
+    "acronym": "OEM",
+    "expansion": "Original Equipment Manufacturer",
+    "meaning": "The primary company that designs, manufactures, and holds intellectual property rights for a defence platform or subsystem.",
+    "ambiguous": false,
+    "civilian_meaning": null,
+    "context_keywords": [
+      "vendor",
+      "foreign",
+      "tot",
+      "manufacturer",
+      "equipment"
+    ]
+  },
+  {
+    "acronym": "DPSU",
+    "expansion": "Defence Public Sector Undertaking",
+    "meaning": "State-owned enterprise under the Department of Defence Production engaged in manufacturing defence platforms, electronics, or vessels.",
+    "ambiguous": false,
+    "civilian_meaning": null,
+    "context_keywords": [
+      "hal",
+      "bel",
+      "mdl",
+      "production",
+      "public",
+      "sector",
+      "ddp"
+    ]
+  },
+  {
+    "acronym": "DDP",
+    "expansion": "Department of Defence Production",
+    "meaning": "Department within the Ministry of Defence responsible for indigenous defence manufacturing, DPSUs, exports, and industrial policy.",
+    "ambiguous": true,
+    "civilian_meaning": "Delivered Duty Paid",
+    "context_keywords": [
+      "mod",
+      "dpsu",
+      "indigenous",
+      "export",
+      "manufacturing",
+      "production"
+    ]
+  },
+  {
+    "acronym": "DMA",
+    "expansion": "Department of Military Affairs",
+    "meaning": "Department within the Ministry of Defence headed by the Chief of Defence Staff focusing on tri-service integration and procurement prioritisation.",
+    "ambiguous": true,
+    "civilian_meaning": "Direct Memory Access / Digital Markets Act",
+    "context_keywords": [
+      "cds",
+      "tri-service",
+      "mod",
+      "military",
+      "affairs",
+      "headed"
+    ]
+  },
+  {
+    "acronym": "CDS",
+    "expansion": "Chief of Defence Staff",
+    "meaning": "Four-star military officer serving as Permanent Chairman of the Chiefs of Staff Committee and Secretary of the Department of Military Affairs.",
+    "ambiguous": true,
+    "civilian_meaning": "Credit Default Swap / Compact Disc",
+    "context_keywords": [
+      "dma",
+      "tri-service",
+      "chief",
+      "staff",
+      "integration",
+      "military"
+    ]
+  },
+  {
+    "acronym": "CFA",
+    "expansion": "Competent Financial Authority",
+    "meaning": "Designated government or military authority empowered to sanction expenditure up to a prescribed financial delegation limit.",
+    "ambiguous": true,
+    "civilian_meaning": "Chartered Financial Analyst",
+    "context_keywords": [
+      "sanction",
+      "approval",
+      "financial",
+      "delegation",
+      "expenditure",
+      "powers"
+    ]
+  },
+  {
+    "acronym": "IFA",
+    "expansion": "Integrated Financial Advisor",
+    "meaning": "Finance representative attached to defence authorities to provide financial concurrence and ensure adherence to procurement rules.",
+    "ambiguous": true,
+    "civilian_meaning": "Independent Financial Adviser",
+    "context_keywords": [
+      "concurrence",
+      "financial",
+      "cfa",
+      "expenditure",
+      "proposal",
+      "advice"
+    ]
+  },
+  {
+    "acronym": "CCS",
+    "expansion": "Cabinet Committee on Security",
+    "meaning": "Apex cabinet committee chaired by the Prime Minister that approves high-value strategic defence acquisitions and national security policies.",
+    "ambiguous": true,
+    "civilian_meaning": "Cascading Style Sheets / Carbon Capture and Storage",
+    "context_keywords": [
+      "cabinet",
+      "prime minister",
+      "approval",
+      "crore",
+      "strategic",
+      "acquisition"
+    ]
+  },
+  {
+    "acronym": "SHQ",
+    "expansion": "Service Headquarters",
+    "meaning": "Headquarters of the Indian Army, Indian Navy, or Indian Air Force responsible for initiating QRs and conducting user trials.",
+    "ambiguous": false,
+    "civilian_meaning": null,
+    "context_keywords": [
+      "army",
+      "navy",
+      "air force",
+      "qr",
+      "trial",
+      "initiated"
+    ]
+  },
+  {
+    "acronym": "SCAP",
+    "expansion": "Services Capital Acquisition Plan",
+    "meaning": "Five-year rolling capital procurement plan consolidating prioritised equipment requirements across the armed forces.",
+    "ambiguous": true,
+    "civilian_meaning": "Security Content Automation Protocol",
+    "context_keywords": [
+      "five-year",
+      "capital",
+      "plan",
+      "rolling",
+      "ltipp",
+      "acquisition"
+    ]
+  },
+  {
+    "acronym": "LTIPP",
+    "expansion": "Long Term Integrated Perspective Plan",
+    "meaning": "Fifteen-year strategic capability roadmap guiding tri-service modernisation and capital acquisition planning.",
+    "ambiguous": false,
+    "civilian_meaning": null,
+    "context_keywords": [
+      "15-year",
+      "perspective",
+      "modernisation",
+      "plan",
+      "tri-service"
+    ]
+  },
+  {
+    "acronym": "ICDS",
+    "expansion": "Integrated Capability Development System",
+    "meaning": "Modernised 10-year capability planning framework introduced under DAP 2020 to replace LTIPP and SCAP.",
+    "ambiguous": true,
+    "civilian_meaning": "Integrated Child Development Services",
+    "context_keywords": [
+      "dap",
+      "2020",
+      "capability",
+      "10-year",
+      "ltipp",
+      "plan"
+    ]
+  },
+  {
+    "acronym": "PBG",
+    "expansion": "Performance Bank Guarantee",
+    "meaning": "Financial guarantee furnished by a contracted vendor to assure timely delivery and warranty compliance.",
+    "ambiguous": false,
+    "civilian_meaning": null,
+    "context_keywords": [
+      "vendor",
+      "contract",
+      "guarantee",
+      "bank",
+      "warranty",
+      "3%"
+    ]
+  },
+  {
+    "acronym": "EMD",
+    "expansion": "Earnest Money Deposit",
+    "meaning": "Bid security submitted by participating vendors with their tender response to ensure serious bidding.",
+    "ambiguous": true,
+    "civilian_meaning": "Earth Mover's Distance / Electro-Mechanical Device",
+    "context_keywords": [
+      "bid",
+      "tender",
+      "security",
+      "vendor",
+      "msme",
+      "exempt"
+    ]
+  },
+  {
+    "acronym": "PAC",
+    "expansion": "Proprietary Article Certificate",
+    "meaning": "Formal certification used when a required defence item or spare can only be procured from a single known OEM.",
+    "ambiguous": true,
+    "civilian_meaning": "Political Action Committee / Public Accounts Committee",
+    "context_keywords": [
+      "single",
+      "vendor",
+      "oem",
+      "proprietary",
+      "spare",
+      "procurement"
+    ]
+  },
+  {
+    "acronym": "AMC",
+    "expansion": "Annual Maintenance Contract",
+    "meaning": "Recurring service agreement covering routine preventive and corrective maintenance of defence equipment after warranty expiry.",
+    "ambiguous": true,
+    "civilian_meaning": "Asset Management Company / American Multi-Cinema",
+    "context_keywords": [
+      "maintenance",
+      "warranty",
+      "service",
+      "equipment",
+      "post-warranty",
+      "contract"
+    ]
+  },
+  {
+    "acronym": "CMC",
+    "expansion": "Comprehensive Maintenance Contract",
+    "meaning": "All-inclusive maintenance agreement covering both servicing labour and replacement spares for defence equipment.",
+    "ambiguous": true,
+    "civilian_meaning": "Chemistry, Manufacturing, and Controls / Christian Medical College",
+    "context_keywords": [
+      "maintenance",
+      "spares",
+      "contract",
+      "equipment",
+      "all-inclusive"
+    ]
+  },
+  {
+    "acronym": "SOW",
+    "expansion": "Statement of Work",
+    "meaning": "Detailed contractual annex specifying deliverables, milestones, technical tasks, and acceptance criteria for a vendor.",
+    "ambiguous": true,
+    "civilian_meaning": "Female pig / To plant seeds",
+    "context_keywords": [
+      "deliverable",
+      "milestone",
+      "contract",
+      "rfp",
+      "vendor",
+      "task"
+    ]
+  },
+  {
+    "acronym": "DGAQA",
+    "expansion": "Directorate General of Aeronautical Quality Assurance",
+    "meaning": "Ministry of Defence organisation responsible for quality assurance and airworthiness certification of military airborne stores.",
+    "ambiguous": false,
+    "civilian_meaning": null,
+    "context_keywords": [
+      "aeronautical",
+      "quality",
+      "assurance",
+      "airborne",
+      "certification"
+    ]
+  },
+  {
+    "acronym": "DGQA",
+    "expansion": "Directorate General of Quality Assurance",
+    "meaning": "Organisation under the Department of Defence Production responsible for quality assurance of land and naval defence stores.",
+    "ambiguous": false,
+    "civilian_meaning": null,
+    "context_keywords": [
+      "quality",
+      "assurance",
+      "inspection",
+      "stores",
+      "ddp"
+    ]
+  },
+  {
+    "acronym": "PCDA",
+    "expansion": "Principal Controller of Defence Accounts",
+    "meaning": "Senior defence accounts office responsible for auditing contracts, vetting payments, and maintaining defence financial accounts.",
+    "ambiguous": false,
+    "civilian_meaning": null,
+    "context_keywords": [
+      "audit",
+      "payment",
+      "accounts",
+      "bill",
+      "vetting",
+      "mod"
+    ]
+  },
+  {
+    "acronym": "CAG",
+    "expansion": "Comptroller and Auditor General",
+    "meaning": "Constitutional audit authority that independently audits Ministry of Defence procurement contracts, offset compliance, and expenditure.",
+    "ambiguous": false,
+    "civilian_meaning": null,
+    "context_keywords": [
+      "audit",
+      "report",
+      "parliament",
+      "offset",
+      "compliance"
+    ]
+  },
+  {
+    "acronym": "CVC",
+    "expansion": "Central Vigilance Commission",
+    "meaning": "Apex anti-corruption oversight body whose integrity and tendering guidelines apply to Indian defence procurement.",
+    "ambiguous": true,
+    "civilian_meaning": "Corporate Venture Capital / Central Venous Catheter",
+    "context_keywords": [
+      "vigilance",
+      "integrity",
+      "tender",
+      "guideline",
+      "oversight"
+    ]
+  },
+  {
+    "acronym": "IP",
+    "expansion": "Integrity Pact",
+    "meaning": "Binding pre-contract agreement between the Ministry of Defence and bidders prohibiting bribery and corrupt practices above threshold contract values.",
+    "ambiguous": true,
+    "civilian_meaning": "Internet Protocol / Intellectual Property",
+    "context_keywords": [
+      "pact",
+      "pre-contract",
+      "bidder",
+      "crore",
+      "bribery",
+      "signed",
+      "iem"
+    ]
+  },
+  {
+    "acronym": "IEM",
+    "expansion": "Independent External Monitor",
+    "meaning": "Eminent independent person appointed to review bidder complaints and monitor compliance with the Pre-Contract Integrity Pact.",
+    "ambiguous": true,
+    "civilian_meaning": "In-Ear Monitor",
+    "context_keywords": [
+      "integrity",
+      "pact",
+      "complaint",
+      "monitor",
+      "cvc",
+      "bidder"
+    ]
+  },
+  {
+    "acronym": "MRO",
+    "expansion": "Maintenance, Repair and Overhaul",
+    "meaning": "Lifecycle technical support services for aircraft, naval vessels, and land platforms to maintain operational availability.",
+    "ambiguous": false,
+    "civilian_meaning": null,
+    "context_keywords": [
+      "aircraft",
+      "lifecycle",
+      "overhaul",
+      "support",
+      "repair"
+    ]
+  },
+  {
+    "acronym": "SP",
+    "expansion": "Strategic Partnership",
+    "meaning": "DAP 2020 model enabling selected Indian private companies to partner with foreign OEMs to build major defence platforms in India.",
+    "ambiguous": true,
+    "civilian_meaning": "Superintendent of Police / Service Provider / Selling Price",
+    "context_keywords": [
+      "model",
+      "dap",
+      "private",
+      "oem",
+      "platform",
+      "chapter",
+      "indian"
+    ]
+  },
+  {
+    "acronym": "iDEX",
+    "expansion": "Innovations for Defence Excellence",
+    "meaning": "Ministry of Defence ecosystem fostering defence innovation by funding startups, MSMEs, and academic researchers through DISC challenges.",
+    "ambiguous": false,
+    "civilian_meaning": null,
+    "context_keywords": [
+      "startup",
+      "msme",
+      "innovation",
+      "disc",
+      "dio",
+      "grant"
+    ]
+  },
+  {
+    "acronym": "DIO",
+    "expansion": "Defence Innovation Organisation",
+    "meaning": "Not-for-profit Section 8 company formed by HAL and BEL to administer the iDEX framework.",
+    "ambiguous": true,
+    "civilian_meaning": "Digital Input/Output",
+    "context_keywords": [
+      "idex",
+      "hal",
+      "bel",
+      "innovation",
+      "startup",
+      "section 8"
+    ]
+  },
+  {
+    "acronym": "TDF",
+    "expansion": "Technology Development Fund",
+    "meaning": "DRDO-administered scheme providing grants to Indian MSMEs and startups for indigenous development of defence components and subsystems.",
+    "ambiguous": true,
+    "civilian_meaning": "Tour de France / Tenofovir Disoproxil Fumarate",
+    "context_keywords": [
+      "drdo",
+      "msme",
+      "grant",
+      "scheme",
+      "indigenous",
+      "startup"
+    ]
+  },
+  {
+    "acronym": "PIL",
+    "expansion": "Positive Indigenisation List",
+    "meaning": "Notified list of defence items, platforms, and sub-systems placed under phased import embargo to promote domestic manufacturing.",
+    "ambiguous": true,
+    "civilian_meaning": "Public Interest Litigation",
+    "context_keywords": [
+      "indigenisation",
+      "import",
+      "embargo",
+      "notified",
+      "mod",
+      "domestic"
+    ]
+  },
+  {
+    "acronym": "LTE",
+    "expansion": "Limited Tender Enquiry",
+    "meaning": "Procurement method where bids are invited from a restricted list of pre-qualified or registered vendors.",
+    "ambiguous": true,
+    "civilian_meaning": "Long-Term Evolution (4G mobile standard)",
+    "context_keywords": [
+      "tender",
+      "vendor",
+      "bid",
+      "registered",
+      "procurement",
+      "enquiry"
+    ]
+  },
+  {
+    "acronym": "OTE",
+    "expansion": "Open Tender Enquiry",
+    "meaning": "Competitive procurement process open to all eligible vendors through public tender portals such as CPPP.",
+    "ambiguous": true,
+    "civilian_meaning": "On-Target Earnings",
+    "context_keywords": [
+      "tender",
+      "cppp",
+      "competitive",
+      "vendor",
+      "public",
+      "enquiry"
+    ]
+  },
+  {
+    "acronym": "GTE",
+    "expansion": "Global Tender Enquiry",
+    "meaning": "International tendering route used only when required defence equipment or technology is not available domestically.",
+    "ambiguous": true,
+    "civilian_meaning": "Grand Touring Endurance",
+    "context_keywords": [
+      "global",
+      "tender",
+      "foreign",
+      "import",
+      "enquiry",
+      "domestic"
+    ]
+  },
+  {
+    "acronym": "CPPP",
+    "expansion": "Central Public Procurement Portal",
+    "meaning": "Government of India e-procurement portal where public defence tenders and contract awards are published.",
+    "ambiguous": false,
+    "civilian_meaning": null,
+    "context_keywords": [
+      "portal",
+      "tender",
+      "e-procurement",
+      "published",
+      "nic"
+    ]
+  },
+  {
+    "acronym": "GeM",
+    "expansion": "Government e-Marketplace",
+    "meaning": "Online national public procurement portal used by MoD units for purchasing common-use goods and services.",
+    "ambiguous": true,
+    "civilian_meaning": "Precious stone / Ruby gem",
+    "context_keywords": [
+      "portal",
+      "procurement",
+      "mod",
+      "goods",
+      "common-use",
+      "purchase"
+    ]
+  },
+  {
+    "acronym": "B&D",
+    "expansion": "Buy and Make (Indian)",
+    "meaning": "Procurement shorthand in legacy DPP/DAP discussions for acquiring initial units with mandatory ToT for licensed indigenous production.",
+    "ambiguous": false,
+    "civilian_meaning": null,
+    "context_keywords": [
+      "buy",
+      "make",
+      "tot",
+      "indigenous",
+      "category"
+    ]
+  },
+  {
+    "acronym": "MoD",
+    "expansion": "Ministry of Defence",
+    "meaning": "Apex ministry of the Government of India responsible for national defence policy, procurement, and administration of the armed forces.",
+    "ambiguous": true,
+    "civilian_meaning": "Modulo operator / Game modification",
+    "context_keywords": [
+      "government",
+      "india",
+      "ministry",
+      "policy",
+      "procurement",
+      "raksha"
+    ]
+  },
+  {
+    "acronym": "DRDO",
+    "expansion": "Defence Research and Development Organisation",
+    "meaning": "Premier R&D agency under the Ministry of Defence responsible for developing indigenous defence technologies and systems.",
+    "ambiguous": false,
+    "civilian_meaning": null,
+    "context_keywords": [
+      "research",
+      "development",
+      "laboratory",
+      "indigenous",
+      "technology"
+    ]
+  },
+  {
+    "acronym": "HAL",
+    "expansion": "Hindustan Aeronautics Limited",
+    "meaning": "Navratna DPSU engaged in design, manufacturing, and MRO of military aircraft, helicopters, and aero-engines.",
+    "ambiguous": true,
+    "civilian_meaning": "Hardware Abstraction Layer / HAL 9000",
+    "context_keywords": [
+      "aircraft",
+      "helicopter",
+      "dpsu",
+      "bengaluru",
+      "aeronautics",
+      "mro"
+    ]
+  },
+  {
+    "acronym": "BEL",
+    "expansion": "Bharat Electronics Limited",
+    "meaning": "Navratna DPSU specializing in defence radars, communication systems, electronic governance, and aerospace electronics.",
+    "ambiguous": true,
+    "civilian_meaning": "Bell unit (decibel)",
+    "context_keywords": [
+      "radar",
+      "electronics",
+      "dpsu",
+      "communication",
+      "bengaluru"
+    ]
+  },
+  {
+    "acronym": "MDL",
+    "expansion": "Mazagon Dock Shipbuilders Limited",
+    "meaning": "Mumbai-based defence shipyard DPSU constructing naval ships and submarines for the Indian Navy.",
+    "ambiguous": true,
+    "civilian_meaning": "Minimum Description Length / Material Definition Language",
+    "context_keywords": [
+      "shipyard",
+      "mumbai",
+      "navy",
+      "vessel",
+      "dpsu",
+      "shipbuilder"
+    ]
+  },
+  {
+    "acronym": "GRSE",
+    "expansion": "Garden Reach Shipbuilders and Engineers",
+    "meaning": "Kolkata-based defence shipyard DPSU building warships, patrol vessels, and modular bridges.",
+    "ambiguous": false,
+    "civilian_meaning": null,
+    "context_keywords": [
+      "kolkata",
+      "shipyard",
+      "warship",
+      "navy",
+      "dpsu"
+    ]
+  },
+  {
+    "acronym": "BDL",
+    "expansion": "Bharat Dynamics Limited",
+    "meaning": "Hyderabad-based DPSU engaged in manufacturing defence systems and allied equipment under the Department of Defence Production.",
+    "ambiguous": false,
+    "civilian_meaning": null,
+    "context_keywords": [
+      "hyderabad",
+      "dpsu",
+      "ddp",
+      "manufacturing",
+      "production"
+    ]
+  },
+  {
+    "acronym": "BEML",
+    "expansion": "Bharat Earth Movers Limited",
+    "meaning": "Bengaluru-based PSU manufacturing high-mobility defence vehicles, recovery vehicles, and metro/mining equipment.",
+    "ambiguous": false,
+    "civilian_meaning": null,
+    "context_keywords": [
+      "vehicle",
+      "high-mobility",
+      "psu",
+      "bengaluru",
+      "defence"
+    ]
+  },
+  {
+    "acronym": "MIDHANI",
+    "expansion": "Mishra Dhatu Nigam Limited",
+    "meaning": "Hyderabad-based DPSU manufacturing special steels, superalloys, and titanium alloys for defence and aerospace applications.",
+    "ambiguous": false,
+    "civilian_meaning": null,
+    "context_keywords": [
+      "alloy",
+      "titanium",
+      "superalloy",
+      "hyderabad",
+      "dpsu"
+    ]
+  },
+  {
+    "acronym": "DOMW",
+    "expansion": "Defence Offset Management Wing",
+    "meaning": "Nodal office under DDP responsible for administering, monitoring, and auditing defence offset obligations of foreign OEMs.",
+    "ambiguous": false,
+    "civilian_meaning": null,
+    "context_keywords": [
+      "offset",
+      "foreign",
+      "oem",
+      "ddp",
+      "audit",
+      "obligation"
+    ]
+  },
+  {
+    "acronym": "PBL",
+    "expansion": "Performance Based Logistics",
+    "meaning": "Outcome-oriented product support contracting model where vendor payment is tied to agreed equipment availability metrics.",
+    "ambiguous": true,
+    "civilian_meaning": "Project-Based Learning",
+    "context_keywords": [
+      "logistics",
+      "availability",
+      "support",
+      "contract",
+      "lifecycle",
+      "vendor"
+    ]
+  },
+  {
+    "acronym": "DPP-2016",
+    "expansion": "Defence Procurement Procedure 2016",
+    "meaning": "The 2016 edition of India's capital defence procurement manual that first introduced the Buy (Indian-IDDM) category.",
+    "ambiguous": false,
+    "civilian_meaning": null,
+    "context_keywords": [
+      "2016",
+      "iddm",
+      "procurement",
+      "manual"
+    ]
+  }
+]
