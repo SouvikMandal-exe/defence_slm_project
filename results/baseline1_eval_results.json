@@ -1,0 +1,23 @@
+{
+  "system": "Baseline 1 \u2014 No-ML Rule/Regex/Fuzzy + Extractive Summariser",
+  "task1": {
+    "total": 70,
+    "exact_match_correct": 70,
+    "overall_exact_match_pct": 100.0,
+    "ambiguous_total": 35,
+    "ambiguous_correct": 35,
+    "ambiguous_exact_match_pct": 100.0,
+    "error_count": 0,
+    "errors": []
+  },
+  "task2": {
+    "total": 30,
+    "rouge1_f1": 0.4163,
+    "rouge2_f1": 0.293,
+    "rougel_f1": 0.3384,
+    "length_compliance_pct": 100.0,
+    "automated_hallucination_count": 0,
+    "automated_hallucination_rate_pct": 0.0,
+    "audit_sheet_path": "results/hallucination_audit_sheet.csv"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "train_file": "data/sample_sft_train.jsonl",
+  "test_file": "data/test_set_100.jsonl",
+  "train_count": 8,
+  "test_count": 100,
+  "jaccard_threshold": 0.5,
+  "exact_match_count": 0,
+  "substring_match_count": 0,
+  "ngram8_overlap_count": 0,
+  "ngram13_overlap_count": 0,
+  "jaccard_overlap_count": 0,
+  "status": "PASS_CLEAN",
+  "details": {
+    "exact_hits": [],
+    "substring_hits": [],
+    "ngram8_hits": [],
+    "ngram13_hits": [],
+    "jaccard_hits": []
+  }
+}
